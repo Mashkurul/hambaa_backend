@@ -41,6 +41,63 @@ npm start
 
 The server listens on port `5000` by default, or on the port specified by `PORT`.
 
+## Project structure
+
+```text
+.
+├── config/
+│   └── database.js
+├── controllers/
+│   ├── authController.js
+│   ├── cleaningController.js
+│   ├── cowController.js
+│   ├── dashboardController.js
+│   ├── employeeController.js
+│   ├── feedController.js
+│   ├── feedingController.js
+│   ├── healthController.js
+│   ├── milkController.js
+│   ├── salesController.js
+│   └── watchmanController.js
+├── middleware/
+│   └── authMiddleware.js
+├── models/
+│   ├── CleaningTask.js
+│   ├── Cow.js
+│   ├── Customer.js
+│   ├── DeliveryLog.js
+│   ├── Feed.js
+│   ├── FeedingRecord.js
+│   ├── HealthIssue.js
+│   ├── HealthRecord.js
+│   ├── MilkRecord.js
+│   ├── Product.js
+│   ├── Sale.js
+│   ├── SanitationReport.js
+│   ├── SecurityIncident.js
+│   ├── User.js
+│   ├── VehicleLog.js
+│   ├── VisitorLog.js
+│   └── WatchmanAttendance.js
+├── routes/
+│   ├── authRoutes.js
+│   ├── cleaningRoutes.js
+│   ├── cowRoutes.js
+│   ├── dashboardRoutes.js
+│   ├── employeeRoutes.js
+│   ├── feedingRoutes.js
+│   ├── feedRoutes.js
+│   ├── healthRoutes.js
+│   ├── milkRoutes.js
+│   ├── salesRoutes.js
+│   └── watchmanRoutes.js
+├── .gitignore
+├── package-lock.json
+├── package.json
+├── seed.js
+└── server.js
+```
+
 ## API routes
 
 | Prefix | Area |
