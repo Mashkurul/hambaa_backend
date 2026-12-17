@@ -115,3 +115,4 @@ The server listens on port `5000` by default, or on the port specified by `PORT`
 | `/api/dashboard` | Dashboard |
 
 Authentication endpoints include `POST /api/auth/login` and the protected `GET /api/auth/me`.
+
